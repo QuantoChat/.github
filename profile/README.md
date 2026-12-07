@@ -1,4 +1,4 @@
-## Quanto
+<img src="https://raw.githubusercontent.com/QuantoChat/quanto/main/docs/brand/quanto-banner.png" width="640" alt="Quanto">
 
 Messaging with post-quantum end-to-end encryption. No phone number, no app store, just a browser.
 
